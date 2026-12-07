@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        //no 3
+        // let  angka = Number(prompt("masukan angka"));
+        // if (angka == 0) {
+        //     alert("off");
+        // }else if(angka == 1){
+        //     alert("on");
+        // }
+
+        //no 4
+        // TANPA LOOPING
+//         let harga = Number(prompt("Masukkan harga barang pertama:"));
+//         let harga2 = Number(prompt("Masukkan harga barang kedua:"));
+//         let harga3 = Number(prompt("Masukkan harga barang ketiga:"));
+//         let total = harga + harga2 + harga3;
+//         let diskon = total * 0.10;
+//         let hargaAkhir = total - diskon;
+//         if (total > 100000) {
+//     alert(
+//         "Selamat! Anda mendapat diskon 10%\n" +
+//         "Harga Setelah Diskon: Rp" + hargaAkhir
+//     );
+// } else {
+//     alert("Total belanja Anda: Rp" + total + " (Belum mendapat diskon)");
+// }
+
+//DENGAN LOOPING
+// let totall = 0; 
+
+// for (let i = 1; i <= 3; i++) {
+//     let harga = Number(prompt("Masukkan harga barang ke-" + i + ":"));
+//     totall += harga; 
+// }
+
+// if (totall > 100000) {
+//     let diskon = totall * 0.10;
+//     let hargaAkhir = totall - diskon;
+//     alert(
+//         "Selamat Anda mendapat diskon 10%\n" +
+//         "Total Awal:" + totall + "\n" +
+//         "Harga Setelah Diskon:" + hargaAkhir
+//     );
+// } else {
+//     alert("Total harga yang harus dibayar:" + totall);
+// } 
+
+
+//no5
+// let jam =Number(prompt("Masukan jam lembur anda"));
+// if (jam <6){
+//     alert("gaji lembur anda 100000");
+// }else if(jam == 6){
+//     alert("gaji lembur anda 200000");
+// }else if(jam >6){
+//     alert("gaji lembur anda 300000");
+// }
+
+//no6
+// let tinggiAir = Number(prompt("Masukkan tinggi air (dalam meter):"));
+
+// if (tinggiAir <= 500.0) {
+//     alert("Status: AMAN");
+// } else if (tinggiAir <= 600.0) {
+//     alert("Status: WASPADA");
+// } else if (tinggiAir <= 650.0) {
+//     alert("Status: SIAGA 2");
+// } else {
+//     alert("Status: SIAGA 1");
+// }
+
+
+
+
+
+// DENGAN TRY CATCHHHHHHHHHHHHH
+// NO 3
+// NO 3
+try {
+    let angka = Number(prompt("Masukkan angka (0 atau 1):"));
+
+    if (angka === 0) {
+        alert("off");
+    } else if (angka === 1) {
+        alert("on");
+    } else {
+        throw new Error("Input harus angka 0 atau 1!");
+    }
+} catch (error) {
+    alert("Error: " + error.message);
+} finally {
+    alert("Proses selesai.");
+}
+
+// NO 4 (TANPA LOOPING)
+// try {
+//     let harga = Number(prompt("Masukkan harga barang pertama:"));
+//     let harga2 = Number(prompt("Masukkan harga barang kedua:"));
+//     let harga3 = Number(prompt("Masukkan harga barang ketiga:"));
+//     let total = harga + harga2 + harga3;
+
+//     if (total > 100000) {
+//         let diskon = total * 0.10;
+//         let hargaAkhir = total - diskon;
+//         alert(
+//             "Selamat! Anda mendapat diskon 10%\n" +
+//             "Harga Setelah Diskon: Rp" + hargaAkhir
+//         );
+//     } else if (total >= 0) {
+//         alert("Total belanja Anda: Rp" + total + " (Belum mendapat diskon)");
+//     } else {
+//         throw new Error("Harga tidak valid!");
+//     }
+// } catch (error) {
+//     alert("Error: " + error.message);
+// } finally {
+//     alert("Proses selesai.");
+// }
+
+// NO 5
+// try {
+//     let jam = Number(prompt("Masukkan jam lembur anda:"));
+
+//     if (jam >= 0 && jam < 6) {
+//         alert("Gaji lembur anda 100000");
+//     } else if (jam === 6) {
+//         alert("Gaji lembur anda 200000");
+//     } else if (jam > 6) {
+//         alert("Gaji lembur anda 300000");
+//     } else {
+//         throw new Error("Jam lembur tidak valid!");
+//     }
+// } catch (error) {
+//     alert("Error: " + error.message);
+// } finally {
+//     alert("Proses selesai.");
+// }
+
+// NO 6
+// try {
+//     let tinggiAir = Number(prompt("Masukkan tinggi air (dalam meter):"));
+
+//     if (tinggiAir >= 0 && tinggiAir <= 500.0) {
+//         alert("Status: AMAN");
+//     } else if (tinggiAir > 500.0 && tinggiAir <= 600.0) {
+//         alert("Status: WASPADA");
+//     } else if (tinggiAir > 600.0 && tinggiAir <= 650.0) {
+//         alert("Status: SIAGA 2");
+//     } else if (tinggiAir > 650.0) {
+//         alert("Status: SIAGA 1");
+//     } else {
+//         throw new Error("Tinggi air tidak valid!");
+//     }
+// } catch (error) {
+//     alert("Error: " + error.message);
+// } finally {
+//     alert("Proses selesai.");
+// }
+
+
+    </script>
+</body>
+</html>

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+      function tahunkabisat() {
+
+    for (let tahun = 1900; tahun <= 2026; tahun++) {
+
+        if (tahun % 400 == 0) {
+            console.log(`${tahun} adalah tahun kabisat`);
+
+        } else if (tahun % 100 == 0) {
+            console.log(`${tahun} bukan tahun kabisat`);
+
+        } else if (tahun % 4 == 0) {
+            console.log(`${tahun} adalah tahun kabisat`);
+
+        } else {
+            console.log(`${tahun} bukan tahun kabisat`);
+        }
+
+    }
+
+}
+
+tahunkabisat();
+    </script>
+</body>
+</html>

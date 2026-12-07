@@ -1,0 +1,97 @@
+
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Perhitungan Harga Jeruk</title>
+</head>
+<body>
+
+    <script>
+        let hargajeruk = 500 * 10;
+        let beratjeruk = Number(prompt("Masukkan berat jeruk yang dibeli (dalam kg):"));
+        let totalharga = hargajeruk * beratjeruk;
+        let diskon = 0.05;
+        let jumlahdiskon = totalharga * diskon;
+        let totalbayar = totalharga - jumlahdiskon;
+        
+        alert(
+            "Harga jeruk sebelum diskon adalah: Rp" + totalharga +
+            "\nDiskon sebesar 5% adalah: Rp" + jumlahdiskon +
+            "\nTotal harga setelah diskon adalah: Rp" + totalbayar
+        );
+
+        cekharga(berat);
+    </script>
+
+</body>
+</html> -->
+
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let angka = number(promnt("masukan angka"));
+        function cekangka(angka) {
+            let satuanangka = angka % 10;
+            let puluhan = math.floor(angka/10) % 10;
+            let ratusan = math.floor(angka / 100)% 10;
+            let ribuan = math.floor(angka / 1000)% 10;
+            alert(
+
+            "satuan = " +
+            satuan +
+
+            "\n puluhan = " +
+            puluhan
+            )
+        }
+    </script>
+</body>
+</html> -->
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        function cekAngka(angka) {
+            if (Number.isNaN(angka) || !Number.isFinite(angka)) {
+                throw new Error("Input harus berupa angka yang valid.");
+            } 
+            let satuan = Math.abs(angka) % 10;
+            let puluhan = Math.floor(Math.abs(angka) / 10) % 10;
+            let ratusan = Math.floor(Math.abs(angka) / 100) % 10;
+            let ribuan = Math.floor(Math.abs(angka) / 1000) % 10;
+            alert(
+                "satuan = " + satuan +
+                "\npuluhan = " + puluhan +
+                "\nratusan = " + ratusan +
+                "\nribuan = " + ribuan
+            );
+        }
+        try {
+            let input = prompt("Masukkan angka:");
+            if (input === null || input.trim() === "") {
+                throw new Error("Input tidak boleh kosong.");
+            }
+            let angka = Number(input);
+            cekAngka(angka);
+        } catch (error) {
+            console.error("Terjadi kesalahan:", error);
+            alert("Terjadi error: " + error.message);
+        }
+    </script>
+</body>
+</html>

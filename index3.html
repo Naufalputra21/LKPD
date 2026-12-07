@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let code = prompt("Masukan no code pegawai (contoh: A0101199901)");
+
+        function cariCode() {
+            // Kalau kode kurang dari 11 karakter, langsung kirim pesan
+            if (code === null || code.length !== 11) {
+                return "Kode harus 11 karakter. Contoh: A0101199901";
+            }
+
+            // Potong kode jadi bagian-bagian kecil
+            let golongan = code.substring(0, 1);
+            let tanggal = code.substring(1, 3);
+            let bulan = Number(code.substring(3, 5));
+            let tahun = code.substring(5, 9);
+            let codeIdentitas = code.substring(9, 11);
+            let namaBulan;
+
+            // Ubah angka bulan jadi nama bulan
+            switch (bulan) {
+                case 1:
+                    namaBulan = "Januari";
+                    break;
+                case 2:
+                    namaBulan = "Februari";
+                    break;
+                case 3:
+                    namaBulan = "Maret";
+                    break;
+                case 4:
+                    namaBulan = "April";
+                    break;
+                case 5:
+                    namaBulan = "Mei";
+                    break;
+                case 6:
+                    namaBulan = "Juni";
+                    break;
+                case 7:
+                    namaBulan = "Juli";
+                    break;
+                case 8:
+                    namaBulan = "Agustus";
+                    break;
+                case 9:
+                    namaBulan = "September";
+                    break;
+                case 10:
+                    namaBulan = "Oktober";
+                    break;
+                case 11:
+                    namaBulan = "November";
+                    break;
+                case 12:
+                    namaBulan = "Desember";
+                    break;
+                default:
+                    namaBulan = "Tidak valid";
+            }
+
+            return (
+                "Golongan: " + golongan + "\n" +
+                "Tanggal: " + tanggal + "\n" +
+                "Bulan: " + namaBulan + "\n" +
+                "Tahun: " + tahun + "\n" +
+                "Kode identitas: " + codeIdentitas
+            );
+        }
+
+        console.log(cariCode());
+    </script>
+</body>
+</html>

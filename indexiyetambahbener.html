@@ -1,0 +1,37 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Menentukan Grade</title>
+</head>
+<body>
+
+<script>
+    function cekGrade() {
+        let pabp = Number(prompt("Masukkan nilai Pabp"));
+        let matematika = Number(prompt("Masukkan nilai Matematika"));
+        let dpk = Number(prompt("Masukkan nilai DPK"));
+
+        let rata = (pabp + matematika + dpk) / 3;
+        let grade;
+        if (rata >= 80 && rata <= 100) {
+            grade = "A";
+        } else if (rata >= 75) {
+            grade = "B";
+        } else if (rata >= 65) {
+            grade = "C";
+        } else if (rata >= 45) {
+            grade = "D";
+        } else if (rata >= 0) {
+            grade = "E";
+        } else {
+            grade = "K";
+        }
+        alert("Rata-rata = " + rata.toFixed(2) +
+              "\nGrade = " + grade);
+    }
+    cekGrade();
+</script>
+
+</body>
+</html>

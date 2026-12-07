@@ -1,0 +1,57 @@
+
+<
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Kode naufal putra hidayat PPLG X-1</title>
+</head>
+<body>
+
+<script>
+    function cekPegawai() {
+        let kode = prompt("Masukkan kode pegawai:");
+
+        let golongan = kode.substring(0, 1);
+        let tanggal = kode.substring(1, 3);
+        let bulan = kode.substring(3, 5);
+        let tahun = kode.substring(5, 9);
+        let nomor = kode.substring(9, 11);
+        let namaBulan;
+        if (bulan == "01") {
+            namaBulan = "JANUARI";
+        } else if (bulan == "02") {
+            namaBulan = "FEBRUARI";
+        } else if (bulan == "03") {
+            namaBulan = "MARET";
+        } else if (bulan == "04") {
+            namaBulan = "APRIL";
+        } else if (bulan == "05") {
+            namaBulan = "MEI";
+        } else if (bulan == "06") {
+            namaBulan = "JUNI";
+        } else if (bulan == "07") {
+            namaBulan = "JULI";
+        } else if (bulan == "08") {
+            namaBulan = "AGUSTUS";
+        } else if (bulan == "09") {
+            namaBulan = "SEPTEMBER";
+        } else if (bulan == "10") {
+            namaBulan = "OKTOBER";
+        } else if (bulan == "11") {
+            namaBulan = "NOVEMBER";
+        } else if (bulan == "12") {
+            namaBulan = "DESEMBER";
+        } else {
+            namaBulan = "BULAN TIDAK VALID";
+        }
+        alert(
+            "Golongan = " + golongan +
+            "\nTanggal Lahir = " + tanggal + " " + namaBulan + " " + tahun +
+            "\nNomor Urut = " + nomor
+        );
+    }
+    cekPegawai();
+</script>
+
+</body>
+</html>
